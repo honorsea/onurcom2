@@ -12,7 +12,7 @@
   "nav_modal_fr": "active",
   "nav_modal_tr": "",
 
-  "summary_text": "Étudiant motivé en génie informatique (3e année) et diplômé en génie industriel (major de promotion), possédant une expérience en science des données, et manifestant un vif intérêt pour l'architecture informatique et l'électronique.",
+  "summary_text": "Étudiant motivé en génie informatique (4e année) et diplômé en génie industriel (major de promotion), possédant une expérience en science des données, et manifestant un vif intérêt pour l'architecture informatique et l'électronique.",
   
   "btn_resume": "CV",
   "resume_link": "src/resume.pdf",
@@ -30,7 +30,7 @@
 
   "edu_2_title": "Université Galatasaray",
   "edu_2_sub": "Génie Informatique",
-  "edu_2_badge1": "3e année",
+  "edu_2_badge1": "4e année",
   "edu_2_badge2": "Double Diplôme",
   "edu_2_date": "2023 – Présent",
   "edu_2_loc": "Istanbul, Turquie",

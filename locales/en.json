@@ -12,7 +12,7 @@
   "nav_modal_fr": "",
   "nav_modal_tr": "",
 
-  "summary_text": "Motivated 3rd-year Computer Engineering student and Industrial Engineering graduate (ranked top of my class). Experience in software engineering and data science, with a strong interest in computer architecture and digital electronics.",
+  "summary_text": "Motivated 4th-year Computer Engineering student and Industrial Engineering graduate (ranked top of my class). Experience in systems engineering and data science, with a strong interest in robotics and digital electronics.",
   
   "btn_resume": "Resume",
   "resume_link": "src/resume.pdf",
@@ -30,7 +30,7 @@
 
   "edu_2_title": "Galatasaray University",
   "edu_2_sub": "Computer Engineering",
-  "edu_2_badge1": "3rd year",
+  "edu_2_badge1": "4th year",
   "edu_2_badge2": "Double Major",
   "edu_2_date": "2023 – Present",
   "edu_2_loc": "Istanbul, Turkey",
