@@ -18,6 +18,7 @@
   "resume_link": "src/resume.pdf",
   "btn_coursework": "Dersler",
   "btn_relevant_skills": "Beceriler",
+  "btn_live_demo": "Canlı Demo",
 
   "sec_education": "EĞİTİM",
   
@@ -39,7 +40,7 @@
   "edu_3_sub": "Üretim ve Lojistik Sistemleri ",
   "edu_3_badge1": "Erasmus Değişim Programı",
   "edu_3_date": "Eyl. 2025 – Ara. 2025",
-  "edu_3_loc": "Clermont-Ferrand, France",
+  "edu_3_loc": "Clermont-Ferrand, Fransa",
 
   "edu_4_title": "Bursa Erkek Lisesi",
   "edu_4_sub": "Lise",
@@ -49,12 +50,20 @@
 
   "sec_experience": "DENEYİM",
 
+  "exp_garanti_title": "Garanti BBVA Teknoloji",
+  "exp_garanti_sub": "Yazılım Mühendisliği Stajyeri",
+  "exp_garanti_date": "Tem. 2026 – Kas. 2026",
+  "exp_garanti_loc": "İstanbul, Türkiye",
+  "exp_garanti_desc_1": "Kurumsal bankacılık çözümleri için Java ve Spring Boot ile <strong>RESTful mikroservisler</strong> geliştirdim ve bakımını yaptım; güvenilir sürümler için otomatik testler yazdım.",
+  "exp_garanti_desc_2": "Mobil bankacılık uygulamaları için <strong>React Native</strong>, <strong>TypeScript</strong> ve Figma kullanarak ön yüz özellikleri geliştirdim.",
+  "exp_garanti_desc_3": "Sürüm kontrolü için Git/Bitbucket, derleme ve dağıtım süreçlerini otomatikleştirmek için <strong>Jenkins</strong> tabanlı CI/CD hatları kullandım.",
+
   "exp_1_title": "Renault",
   "exp_1_sub": "Satış Sonrası Mühendislik Stajyeri",
   "exp_1_date": "Tem. 2025 – Ağu. 2025 ",
   "exp_1_loc": "Bursa, Türkiye",
-  "exp_1_desc_1": "Microsoft Power Automate, Power BI ve Power Apps kullanarak çeşitli dijital dönüşüm projeleri geliştirdim.",
-  "exp_1_desc_2": "Bir sürecin çevrim süresinde %98'lik bir kazanım elde ettim. (9:33 dakikadan 8 saniyeye) Veri girişi hata oranını %0'a indirerek 0,02 TSE'lik bir iş gücü tasarrufu sağladım.",
+  "exp_1_desc_1": "Python, Microsoft Power Automate, Power BI ve Power Apps kullanarak çeşitli endüstriyel otomasyon ve dijital dönüşüm projeleri geliştirdim.",
+  "exp_1_desc_2": "Bir sürecin çevrim süresinde <strong>%98'lik bir kazanım</strong> elde ettim (9:33 dakikadan 8 saniyeye); veri girişi hata oranını %0'a indirerek ölçülebilir iş gücü tasarrufu sağladım.",
 
   "exp_2_title": "Google Yapay Zeka ve Teknoloji Akademisi",
   "exp_2_sub": "Trainee",
@@ -87,12 +96,19 @@
 
   "sec_projects": "PROJELER",
 
-  "prj_1_title": "Yapay Zeka Destekli Endüstri 5.0 Akıllı Üretim Sistemlerinin Tasarımı",
+  "prj_gordias_title": "Gordias",
+  "prj_gordias_sub": "Midas (All Rounder Case Study Challenge)",
+  "prj_gordias_badge1": "Vaka Yarışması Projesi",
+  "prj_gordias_date": "Ara 2026",
+  "prj_gordias_desc_1": "All Rounder Case Study Challenge kapsamındaki Midas vakası için (\"Frankofon Bebekler\" ekibiyle) <strong>React 19</strong>, <strong>TypeScript</strong>, Vite ve TradingView Lightweight Charts kullanarak etkileşimli bir masaüstü yatırım platformu prototipi geliştirdim.",
+  "prj_gordias_desc_2": "Üç farklı yatırımcı personasına özel modüller tasarladım: spot, VİOP ve opsiyon risk takibi sunan sürükle-bırak Pro Yatırımcı terminali; tek kısayolla bakiye gizleyen Yayın Stüdyosu ve doğrulanmış paylaşım kartları; yetki kapsamları, risk limitleri ve denetim kaydına sahip MCP uyumlu Yapay Zeka Ajan Konsolu.",
+
+  "prj_1_title": "Endüstri 5.0 Akıllı Üretim için Bilgi Odaklı Yapay Zeka",
   "prj_1_sub": "Galatasaray Üniversitesi",
   "prj_1_badge1": "Bitirme Projesi",
   "prj_1_date": "Şub 2026 – Haz 2026",
-  "prj_1_desc_1": "Üretim hatlarında otonom ve gerçek zamanlı akıl yürütme sağlamak amacıyla çoklu ajan yapay zeka sistemleriyle entegre bir akıllı üretim sistemi geliştirdim.",
-  "prj_1_desc_2": "Proje kapsamında derin öğrenme, RAG destekli büyük dil modelleri ve dijital ikiz teknolojileri kullandım.",
+  "prj_1_desc_1": "Gerçek veri setleri üzerinde üretim parametrelerini gerçek zamanlı optimize etmek için SimPy tabanlı ayrık olaylı Dijital İkiz, Yalın Bilgi Grafiği (RAG) ve araç çağıran büyük dil modellerini birleştiren <strong>nöro-sembolik çoklu ajan mimarisi</strong> geliştirdim.",
+  "prj_1_desc_2": "Endüstri 5.0 üretim hatlarında otonom akıl yürütme sağlayan bu çalışma ile Endüstri Mühendisliği bitirme projesi poster sunumlarında dereceye girdim.",
 
   "prj_2_title": "Projet 2A: Légumerie Tesis Planlama",
   "prj_2_sub": "Michelin & SIGMA Clermont",
@@ -162,6 +178,10 @@
   "soft_6": "Zaman Yönetimi",
 
   "sec_certs": "SERTİFİKALAR",
+  "cert_ielts": "IELTS Academic (Band 8.0)",
+  "cert_commencis": "Commencis Spring Boot Development Camp",
+  "cert_cisco_dspy": "Cisco Python ile Veri Bilimi Temelleri",
+  "cert_cisco_iot": "Cisco IoT'ye Giriş",
   "cert_1": "Cisco Bilgisayar Ağları Temelleri",
   "cert_2": "Cisco Veri Bilimine Giriş",
   "cert_3": "Akbank Sibergüvenlik 101",
@@ -220,6 +240,10 @@
   "sigma_course_10": "İngilizce",
   "sigma_course_11": "Fransızca",
 
+  "modal_garanti_title": "Garanti BBVA Teknoloji Staj Becerileri",
+  "gar_skill_1": "RESTful Mikroservisler",
+  "gar_skill_2": "Otomatik Test",
+
   "modal_renault_title": "Renault Staj Becerileri",
   "ren_skill_1": "İletişim",
   "ren_skill_2": "Proje Yönetimi",
@@ -232,6 +256,8 @@
   "goog_skill_2": "Veri Bilimi",
   "goog_skill_3": "Makine Öğrenmesi",
   "goog_skill_4": "Proje Yönetimi",
+  "goog_skill_5": "Üretken Yapay Zeka",
+  "goog_skill_6": "Ajan İş Akışları",
 
   "modal_yazaki_title": "Yazaki Staj Becerileri",
   "yaz_skill_1": "Üretim Hattı Verimlilik Analizi",
@@ -250,5 +276,16 @@
   "yaz_skill_14": "Tedarik Zinciri Yönetimi",
 
   "modal_ms_title": "Microsoft Office Becerileri",
-  "modal_py_title": "Python Becerileri"
+  "modal_py_title": "Python Becerileri",
+
+  "modal_ielts_title": "IELTS Academic",
+  "ielts_item_1": "Genel Puan: 8.0",
+  "ielts_item_2": "CEFR Seviyesi: C1",
+  "ielts_item_3": "Tarih: Kas. 2026",
+
+  "modal_commencis_title": "Commencis Spring Boot Development Camp",
+  "comm_item_date": "Eyl. 2026 – Eki. 2026",
+  "comm_item_1": "RESTful Web Servisleri",
+  "comm_item_2": "Transaction Yönetimi",
+  "comm_item_3": "Hata Yönetimi"
 }

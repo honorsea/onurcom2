@@ -18,6 +18,7 @@
   "resume_link": "src/resume.pdf",
   "btn_coursework": "Coursework",
   "btn_relevant_skills": "Relevant Skills",
+  "btn_live_demo": "Live Demo",
 
   "sec_education": "EDUCATION",
 
@@ -48,6 +49,14 @@
   "edu_4_loc": "Bursa, Turkey",
 
   "sec_experience": "EXPERIENCE",
+
+  "exp_garanti_title": "Garanti BBVA Teknoloji",
+  "exp_garanti_sub": "Software Engineering Intern",
+  "exp_garanti_date": "Jul. 2026 – Nov. 2026",
+  "exp_garanti_loc": "Istanbul, Turkey",
+  "exp_garanti_desc_1": "Developed and maintained <strong>RESTful microservices</strong> using Java and Spring Boot for enterprise banking solutions, implementing automated tests to ensure reliable releases.",
+  "exp_garanti_desc_2": "Built front-end features for mobile banking applications using <strong>React Native</strong>, <strong>TypeScript</strong>, and Figma.",
+  "exp_garanti_desc_3": "Utilized Git/Bitbucket for version control and <strong>Jenkins</strong>-based CI/CD pipelines to automate builds and support collaborative software development and DevOps workflows.",
 
   "exp_1_title": "Renault Group",
   "exp_1_sub": "After Sales Engineering Intern",
@@ -87,12 +96,19 @@
 
   "sec_projects": "PROJECTS",
 
-  "prj_1_title": "Conception of AI integrated Industry 5.0 Smart Manufacturing Systems",
+  "prj_gordias_title": "Gordias",
+  "prj_gordias_sub": "Midas (All Rounder Case Study Challenge)",
+  "prj_gordias_badge1": "Case Study Project",
+  "prj_gordias_date": "Dec. 2026",
+  "prj_gordias_desc_1": "Engineered an interactive web-based desktop trading platform prototype for the Midas case study (Team \"Frankofon Bebekler\") using <strong>React 19</strong>, <strong>TypeScript</strong>, Vite, and TradingView Lightweight Charts.",
+  "prj_gordias_desc_2": "Designed three persona-tailored modules: a drag-resizable Pro Investor terminal with unified spot, VİOP, and options risk tracking; a Broadcast Studio with one-shortcut privacy mode and verified share cards; and an MCP-ready AI Agent Console with scoped permissions, risk guardrails, and audit logging.",
+
+  "prj_1_title": "Knowledge-Driven AI for Industry 5.0 Smart Manufacturing",
   "prj_1_sub": "Galatasaray University",
   "prj_1_badge1": "Undergraduate Thesis",
   "prj_1_date": "Feb. 2026 – Jun. 2026",
-  "prj_1_desc_1": "Developed an Industry 5.0 smart manufacturing system integrated with multi-agent artificial intelligence systems to achieve autonomous, real-time reasoning on production lines.",
-  "prj_1_desc_2": "Utilized deep learning, large language models with retrieval-augmented generation and digital twins throughout the project.",
+  "prj_1_desc_1": "Engineered a <strong>neuro-symbolic multi-agent architecture</strong> integrating a SimPy discrete-event Digital Twin, a Lean Knowledge Graph (RAG), and tool-calling LLMs to optimize real-time production parameters on real datasets.",
+  "prj_1_desc_2": "Achieved autonomous, knowledge-driven reasoning on Industry 5.0 manufacturing lines and earned recognition at the Industrial Engineering graduation poster showcase.",
 
   "prj_2_title": "Projet 2A: Légumerie Facility Planning",
   "prj_2_sub": "Michelin &amp; SIGMA Clermont",
@@ -162,6 +178,10 @@
   "soft_6": "Time Management",
 
   "sec_certs": "CERTIFICATIONS",
+  "cert_ielts": "IELTS Academic (Band 8.0)",
+  "cert_commencis": "Commencis Spring Boot Development Camp",
+  "cert_cisco_dspy": "Cisco Data Science Essentials With Python",
+  "cert_cisco_iot": "Cisco Introduction to IoT",
   "cert_1": "Cisco Computer Networking Basics",
   "cert_2": "Cisco Introduction to Data Science",
   "cert_3": "Akbank Cybersecurity 101",
@@ -220,6 +240,10 @@
   "sigma_course_10": "English",
   "sigma_course_11": "FLE",
 
+  "modal_garanti_title": "Garanti BBVA Teknoloji Internship Relevant Skills",
+  "gar_skill_1": "RESTful Microservices",
+  "gar_skill_2": "Automated Testing",
+
   "modal_renault_title": "Renault Internship Relevant Skills",
   "ren_skill_1": "Communication",
   "ren_skill_2": "Project Management",
@@ -232,6 +256,8 @@
   "goog_skill_2": "Data Science",
   "goog_skill_3": "Machine Learning",
   "goog_skill_4": "Project Management",
+  "goog_skill_5": "Generative AI",
+  "goog_skill_6": "Agent Workflows",
 
   "modal_yazaki_title": "Yazaki Internship Relevant Skills",
   "yaz_skill_1": "Production Line Efficiency Optimization",
@@ -250,5 +276,16 @@
   "yaz_skill_14": "Supply Chain Management",
 
   "modal_ms_title": "Microsoft Office Skills",
-  "modal_py_title": "Python Skills"
+  "modal_py_title": "Python Skills",
+
+  "modal_ielts_title": "IELTS Academic",
+  "ielts_item_1": "Overall Band Score: 8.0",
+  "ielts_item_2": "CEFR Level: C1",
+  "ielts_item_3": "Issued: Nov. 2026",
+
+  "modal_commencis_title": "Commencis Spring Boot Development Camp",
+  "comm_item_date": "Sep. 2026 – Oct. 2026",
+  "comm_item_1": "RESTful Web Services",
+  "comm_item_2": "Transaction Management",
+  "comm_item_3": "Exception Handling"
 }

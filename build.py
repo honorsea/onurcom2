@@ -1,35 +1,53 @@
 import json
-import os
+import shutil
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DIST = ROOT / "dist"
+
 
 def build_site():
-    # Define the languages and their output filenames
     config = {
-        'en': 'index.html',
-        'fr': 'index_fr.html',
-        'tr': 'index_tr.html'
+        "en": "index.html",
+        "fr": "index_fr.html",
+        "tr": "index_tr.html",
     }
 
-    # Load the master template
-    with open('template.html', 'r', encoding='utf-8') as f:
-        template = f.read()
+    template = (ROOT / "template.html").read_text(encoding="utf-8")
 
-    # Generate each file
+    # Prepare clean Cloudflare Pages output directory
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir(parents=True, exist_ok=True)
+
+    # Generate localized HTML files (both in root for local preview and in dist/ for Cloudflare Pages)
     for lang, output_file in config.items():
-        with open(f'locales/{lang}.json', 'r', encoding='utf-8') as f:
-            translations = json.load(f)
-
+        translations = json.loads((ROOT / "locales" / f"{lang}.json").read_text(encoding="utf-8"))
         html_content = template
-        
-        # Replace all {{ key }} placeholders with JSON values
+
         for key, value in translations.items():
             placeholder = f"{{{{ {key} }}}}"
             html_content = html_content.replace(placeholder, str(value))
 
-        # Write the final HTML file
-        with open(output_file, 'w', encoding='utf-8') as f:
-            f.write(html_content)
-            
-        print(f"Success.")
+        # Check for any unresolved placeholders
+        if "{{" in html_content or "}}" in html_content:
+            raise ValueError(f"Unresolved template placeholder found while building {output_file}")
 
-if __name__ == '__main__':
+        (ROOT / output_file).write_text(html_content, encoding="utf-8")
+        (DIST / output_file).write_text(html_content, encoding="utf-8")
+        print(f"Built {output_file}")
+
+    # Copy public static assets and Cloudflare Pages config into dist/
+    shutil.copy2(ROOT / "style.css", DIST / "style.css")
+    shutil.copytree(ROOT / "src", DIST / "src")
+
+    for cf_file in ("_headers", "_redirects"):
+        src_path = ROOT / cf_file
+        if src_path.exists():
+            shutil.copy2(src_path, DIST / cf_file)
+
+    print("Cloudflare Pages bundle ready in dist/")
+
+
+if __name__ == "__main__":
     build_site()

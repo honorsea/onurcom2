@@ -23,7 +23,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="star.ico">
+    <link rel="icon" type="image/x-icon" href="src/star.ico">
 </head>
 <body>
 
@@ -164,6 +164,28 @@
             <section class="resume-section" id="experience">
                 <h2 class="section-title"><span class="material-symbols-outlined" aria-hidden="true">work</span> {{ sec_experience }}</h2>
 
+                <article class="resume-entry"> <!-- Garanti BBVA Teknoloji -->
+                    <div class="entry-header">
+                        <div class="entry-logo-wrap"><img src="src/garanti.svg" alt="" class="entry-logo" loading="lazy"></div>
+                        <div class="entry-titles">
+                            <h3 class="title-primary">{{ exp_garanti_title }}</h3>
+                            <h3 class="title-secondary">{{ exp_garanti_sub }}</h3>
+                        </div>
+                    </div>
+                    <div class="badges-row">
+                        <span class="badge">{{ exp_garanti_date }}</span>
+                        <span class="badge">{{ exp_garanti_loc }}</span>
+                        <button class="badge badge-outlined" onclick="openModal('modal-garanti-skills')">{{ btn_relevant_skills }}</button>
+                    </div>
+                    <div class="entry-description">
+                        <ul>
+                            <li>{{ exp_garanti_desc_1 }}</li>
+                            <li>{{ exp_garanti_desc_2 }}</li>
+                            <li>{{ exp_garanti_desc_3 }}</li>
+                        </ul>
+                    </div>
+                </article>
+
                 <article class="resume-entry"> <!-- Renault -->
                     <div class="entry-header">
                         <div class="entry-logo-wrap"><img src="src/renault.svg" alt="" class="entry-logo" loading="lazy"></div>
@@ -273,6 +295,28 @@
 
             <section class="resume-section" id="projects">
                 <h2 class="section-title"><span class="material-symbols-outlined" aria-hidden="true">folder</span> {{ sec_projects }}</h2>
+
+                <article class="resume-entry"> <!-- Gordias -->
+                    <div class="entry-header">
+                        <div class="entry-logo-wrap"><img src="src/midas.svg" alt="" class="entry-logo" loading="lazy"></div>
+                        <div class="entry-titles">
+                            <h3 class="title-primary">{{ prj_gordias_title }}</h3>
+                            <h3 class="title-secondary">{{ prj_gordias_sub }}</h3>
+                        </div>
+                    </div>
+                    <div class="badges-row">
+                        <span class="badge">{{ prj_gordias_badge1 }}</span>
+                        <span class="badge">{{ prj_gordias_date }}</span>
+                        <a href="https://gordias.onurdenizozdemir.com" target="_blank" rel="noopener" class="badge badge-link">{{ btn_live_demo }}</a>
+                        <a href="https://github.com/honorsea/gordias" target="_blank" rel="noopener" class="badge badge-link">GitHub</a>
+                    </div>
+                    <div class="entry-description">
+                        <ul>
+                            <li>{{ prj_gordias_desc_1 }}</li>
+                            <li>{{ prj_gordias_desc_2 }}</li>
+                        </ul>
+                    </div>
+                </article>
 
                 <article class="resume-entry">
                     <div class="entry-header">
@@ -449,9 +493,11 @@
                         <span class="skill-group-label">{{ skill_group_2 }}</span>
                         <div class="badges-row">
                             <span onclick="openModal('modal-python')" class="badge badge-link">Python</span>
-                            <span class="badge">C</span>
                             <span class="badge">Java</span>
+                            <span class="badge">C</span>
                             <span class="badge">SQL</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">TypeScript</span>
                             <span class="badge">GAMS</span>
                             <span class="badge">MATLAB</span>
                         </div>
@@ -479,8 +525,18 @@
                         <span class="skill-group-label">{{ skill_group_4 }}</span>
                         <div class="badges-row">
                             <span class="badge badge-link" onclick="openModal('modal-microsoft-office')">Microsoft Office</span>
+                            <span class="badge">Spring Boot</span>
+                            <span class="badge">React</span>
+                            <span class="badge">React Native</span>
+                            <span class="badge">Node.js</span>
+                            <span class="badge">Linux</span>
                             <span class="badge">Git</span>
                             <span class="badge">Docker</span>
+                            <span class="badge">Jenkins</span>
+                            <span class="badge">Maven</span>
+                            <span class="badge">Postman</span>
+                            <span class="badge">Bruno</span>
+                            <span class="badge">Figma</span>
                             <span class="badge">Wireshark</span>
                             <span class="badge">AutoCAD</span>
                             <span class="badge">CATIA V5</span>
@@ -491,7 +547,6 @@
                             <span class="badge">Arena Simulation Software</span>
                             <span class="badge">SimPy</span>
                             <span class="badge">CAMEO Systems Modeler</span>
-                            <span class="badge">Figma</span>
                         </div>
                     </div>
                     <div class="skill-group">
@@ -512,6 +567,10 @@
                 <h2 class="section-title"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span> {{ sec_certs }}</h2>
 
                 <div class="badges-row">
+                    <span onclick="openModal('modal-ielts')" class="badge badge-link">{{ cert_ielts }}</span>
+                    <span onclick="openModal('modal-commencis')" class="badge badge-link">{{ cert_commencis }}</span>
+                    <a href="https://www.credly.com/badges/f78939bf-8785-4bb1-9b7d-24e57ec91f2f" target="_blank" rel="noopener" class="badge badge-link">{{ cert_cisco_dspy }}</a>
+                    <a href="https://www.credly.com/badges/d54eb5d8-ecd8-4b39-aef3-6b25d6a3b91a" target="_blank" rel="noopener" class="badge badge-link">{{ cert_cisco_iot }}</a>
                     <a href="https://www.credly.com/badges/8716045e-23d8-497f-bb69-9d23a66766db" target="_blank" rel="noopener" class="badge badge-link">{{ cert_1 }}</a>
                     <a href="https://www.credly.com/badges/3812a599-1ee6-4bf7-bcb5-0be16793d286" target="_blank" rel="noopener" class="badge badge-link">{{ cert_2 }}</a>
                     <a href="https://akbank-genclik-akademisi.verified.cv/en/verify/96385539758716" target="_blank" rel="noopener" class="badge badge-link">{{ cert_3 }}</a>
@@ -533,8 +592,8 @@
         </div>
         <div class="modal-lang-links">
             <a href="index.html" class="lang-modal-link {{ nav_modal_en }}"><span class="material-symbols">check</span> {{ modal_lang_en }}</a>
-            <a href="index_fr.html" class="lang-modal-link {{ nav_modal_fr }}"> {{ modal_lang_fr }}</a>
-            <a href="index_tr.html" class="lang-modal-link {{ nav_modal_tr }}"> {{ modal_lang_tr }}</a>
+            <a href="index_fr.html" class="lang-modal-link {{ nav_modal_fr }}"><span class="material-symbols">check</span> {{ modal_lang_fr }}</a>
+            <a href="index_tr.html" class="lang-modal-link {{ nav_modal_tr }}"><span class="material-symbols">check</span> {{ modal_lang_tr }}</a>
         </div>
     </dialog>
 
@@ -604,6 +663,30 @@
         </ul>
     </dialog>
 
+    <dialog id="modal-garanti-skills" class="custom-modal">
+        <div class="modal-header">
+            <h3>{{ modal_garanti_title }}</h3>
+            <button class="close-btn" onclick="closeModal(this.closest('dialog'))" aria-label="Close"><span class="material-symbols">close</span></button>
+        </div>
+        <ul class="expanded-list">
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>{{ gar_skill_1 }}</li>
+            <li>React Native</li>
+            <li>TypeScript</li>
+            <li>Figma</li>
+            <li>Git</li>
+            <li>Bitbucket</li>
+            <li>Jenkins</li>
+            <li>CI/CD</li>
+            <li>Maven</li>
+            <li>Postman</li>
+            <li>Bruno</li>
+            <li>{{ gar_skill_2 }}</li>
+            <li>DevOps</li>
+        </ul>
+    </dialog>
+
     <dialog id="modal-renault-stack" class="custom-modal">
         <div class="modal-header">
             <h3>{{ modal_renault_title }}</h3>
@@ -634,6 +717,9 @@
         </div>
         <ul class="expanded-list">
             <li>{{ goog_skill_1 }}</li>
+            <li>{{ goog_skill_5 }}</li>
+            <li>LLMs</li>
+            <li>{{ goog_skill_6 }}</li>
             <li>{{ goog_skill_2 }}</li>
             <li>{{ goog_skill_3 }}</li>
             <li>{{ goog_skill_4 }}</li>
@@ -704,6 +790,36 @@
             <li>Scikit-learn</li>
             <li>TensorFlow</li>
             <li>PyTorch</li>
+        </ul>
+    </dialog>
+
+    <dialog id="modal-ielts" class="custom-modal">
+        <div class="modal-header">
+            <h3>{{ modal_ielts_title }}</h3>
+            <button class="close-btn" onclick="closeModal(this.closest('dialog'))" aria-label="Close"><span class="material-symbols">close</span></button>
+        </div>
+        <ul class="expanded-list">
+            <li>{{ ielts_item_1 }}</li>
+            <li>{{ ielts_item_2 }}</li>
+            <li>{{ ielts_item_3 }}</li>
+            <li>ID: 26TR522915OZDO002A</li>
+        </ul>
+    </dialog>
+
+    <dialog id="modal-commencis" class="custom-modal">
+        <div class="modal-header">
+            <h3>{{ modal_commencis_title }}</h3>
+            <button class="close-btn" onclick="closeModal(this.closest('dialog'))" aria-label="Close"><span class="material-symbols">close</span></button>
+        </div>
+        <ul class="expanded-list">
+            <li>{{ comm_item_date }}</li>
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>{{ comm_item_1 }}</li>
+            <li>Spring Data JPA</li>
+            <li>Spring Security</li>
+            <li>{{ comm_item_2 }}</li>
+            <li>{{ comm_item_3 }}</li>
         </ul>
     </dialog>
 

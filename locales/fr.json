@@ -18,6 +18,7 @@
   "resume_link": "src/resume.pdf",
   "btn_coursework": "Cours",
   "btn_relevant_skills": "Compétences",
+  "btn_live_demo": "Démo en ligne",
 
   "sec_education": "FORMATION",
 
@@ -48,6 +49,14 @@
   "edu_4_loc": "Bursa, Turquie",
 
   "sec_experience": "EXPÉRIENCE",
+
+  "exp_garanti_title": "Garanti BBVA Teknoloji",
+  "exp_garanti_sub": "Stagiaire en Génie Logiciel",
+  "exp_garanti_date": "Juil. 2026 – Nov. 2026",
+  "exp_garanti_loc": "Istanbul, Turquie",
+  "exp_garanti_desc_1": "Développement et maintenance de <strong>microservices RESTful</strong> en Java et Spring Boot pour des solutions bancaires d'entreprise, avec mise en place de tests automatisés pour garantir la fiabilité des déploiements.",
+  "exp_garanti_desc_2": "Développement de fonctionnalités front-end pour les applications de banque mobile avec <strong>React Native</strong>, <strong>TypeScript</strong> et Figma.",
+  "exp_garanti_desc_3": "Utilisation de Git/Bitbucket pour le contrôle de version et de pipelines CI/CD basés sur <strong>Jenkins</strong> pour automatiser les builds et soutenir les flux de travail DevOps.",
 
   "exp_1_title": "Groupe Renault",
   "exp_1_sub": "Stagiaire en Ingénierie Après-Vente",
@@ -87,12 +96,19 @@
 
   "sec_projects": "PROJETS",
 
-  "prj_1_title": "Conception de systèmes de fabrication intelligente Industrie 5.0 intégrés à l'IA",
+  "prj_gordias_title": "Gordias",
+  "prj_gordias_sub": "Midas (All Rounder Case Study Challenge)",
+  "prj_gordias_badge1": "Projet d'Étude de Cas",
+  "prj_gordias_date": "Déc. 2026",
+  "prj_gordias_desc_1": "Développement d'un prototype interactif de plateforme de trading desktop pour l'étude de cas Midas (équipe « Frankofon Bebekler ») avec <strong>React 19</strong>, <strong>TypeScript</strong>, Vite et TradingView Lightweight Charts.",
+  "prj_gordias_desc_2": "Conception de trois espaces adaptés aux profils d'investisseurs : un terminal Pro modulable avec suivi unifié des risques (spot, VİOP, options), un Studio de Diffusion avec mode confidentialité instantané et cartes vérifiées, ainsi qu'une Console d'Agents IA compatible MCP avec permissions ciblées, garde-fous et journal d'audit.",
+
+  "prj_1_title": "IA guidée par les connaissances pour la fabrication intelligente Industrie 5.0",
   "prj_1_sub": "Université Galatasaray",
   "prj_1_badge1": "Thèse de fin d'études",
   "prj_1_date": "Fév. 2026 – Juin 2026",
-  "prj_1_desc_1": "Développement d'un système de production intelligent Industrie 5.0 intégré à des systèmes d'IA multi-agents pour un raisonnement autonome en temps réel sur les lignes de production.",
-  "prj_1_desc_2": "Utilisation du deep learning, des LLM avec RAG (Retrieval-Augmented Generation) et des jumeaux numériques.",
+  "prj_1_desc_1": "Conception d'une <strong>architecture multi-agents neuro-symbolique</strong> intégrant un Jumeau Numérique à événements discrets (SimPy), un Graphe de Connaissances Lean (RAG) et des LLM avec appels d'outils pour optimiser en temps réel les paramètres de production sur des jeux de données réels.",
+  "prj_1_desc_2": "Réalisation d'un raisonnement autonome sur des lignes de production Industrie 5.0 et distinction obtenue lors de la présentation par affiche des projets de fin d'études en Génie Industriel.",
 
   "prj_2_title": "Projet 2A : Planification d'une installation de légumerie",
   "prj_2_sub": "Michelin & SIGMA Clermont",
@@ -162,6 +178,10 @@
   "soft_6": "Gestion du Temps",
 
   "sec_certs": "CERTIFICATIONS",
+  "cert_ielts": "IELTS Academic (Score 8.0)",
+  "cert_commencis": "Commencis Spring Boot Development Camp",
+  "cert_cisco_dspy": "Cisco : Fondamentaux de la Science des Données avec Python",
+  "cert_cisco_iot": "Cisco : Introduction à l'IoT",
   "cert_1": "Cisco : Bases des réseaux informatiques",
   "cert_2": "Cisco : Introduction à la Science des Données",
   "cert_3": "Akbank : Cybersécurité 101",
@@ -220,6 +240,10 @@
   "sigma_course_10": "Anglais",
   "sigma_course_11": "Français Langue Étrangère (FLE)",
 
+  "modal_garanti_title": "Compétences : Stage Garanti BBVA Teknoloji",
+  "gar_skill_1": "Microservices RESTful",
+  "gar_skill_2": "Tests Automatisés",
+
   "modal_renault_title": "Compétences : Stage Renault",
   "ren_skill_1": "Communication",
   "ren_skill_2": "Gestion de Projet",
@@ -232,6 +256,8 @@
   "goog_skill_2": "Science des Données",
   "goog_skill_3": "Machine Learning",
   "goog_skill_4": "Gestion de Projet",
+  "goog_skill_5": "IA Générative",
+  "goog_skill_6": "Flux de travail d'Agents",
 
   "modal_yazaki_title": "Compétences : Stage Yazaki",
   "yaz_skill_1": "Optimisation de l'efficacité des lignes de production",
@@ -250,5 +276,16 @@
   "yaz_skill_14": "Gestion de la Supply Chain",
 
   "modal_ms_title": "Compétences Microsoft Office",
-  "modal_py_title": "Compétences Python"
+  "modal_py_title": "Compétences Python",
+
+  "modal_ielts_title": "IELTS Academic",
+  "ielts_item_1": "Score Global : 8.0",
+  "ielts_item_2": "Niveau CECR : C1",
+  "ielts_item_3": "Délivré : Nov. 2026",
+
+  "modal_commencis_title": "Commencis Spring Boot Development Camp",
+  "comm_item_date": "Sept. 2026 – Oct. 2026",
+  "comm_item_1": "Services Web RESTful",
+  "comm_item_2": "Gestion des Transactions",
+  "comm_item_3": "Gestion des Exceptions"
 }
